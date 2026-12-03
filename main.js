@@ -106,9 +106,12 @@ console.log(funcionario2.mostrarDados());
 funcionario1.aumentarSalario(0.1);
 funcionario2.aumentarSalario(0.15);
 
+
 console.log(funcionario1.mostrarDados());
 console.log(funcionario2.mostrarDados());
 
+funcionario1.cargo = "Desenvolvedor"
+funcionario1.mostrarDados()
 class Jogo {
   constructor(nome, genero, plataforma, horasJogadas, nota) {
     if (nome == "") {
